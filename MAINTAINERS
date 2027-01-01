@@ -12898,6 +12898,7 @@ F:	drivers/i3c/master/i3c-master-cdns.c
 I3C DRIVER FOR RENESAS
 M:	Wolfram Sang <wsa+renesas@sang-engineering.com>
 M:	Tommaso Merciai <tommaso.merciai.xr@bp.renesas.com>
+L:	linux-renesas-soc@vger.kernel.org
 S:	Supported
 F:	Documentation/devicetree/bindings/i3c/renesas,i3c.yaml
 F:	drivers/i3c/master/renesas-i3c.c
@@ -31339,8 +31340,8 @@ F:	arch/x86/platform/pvh/
 F:	arch/x86/xen/
 
 XEN NETWORK BACKEND DRIVER
-M:	Wei Liu <wei.liu@kernel.org>
-M:	Paul Durrant <paul@xen.org>
+M:	Juergen Gross <jgross@suse.com>
+R:	Chunjie Zhu <chunjie.zhu@citrix.com>
 L:	xen-devel@lists.xenproject.org (moderated for non-subscribers)
 L:	netdev@vger.kernel.org
 S:	Supported
